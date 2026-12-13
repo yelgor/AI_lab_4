@@ -18,3 +18,5 @@ python code/run.py --mode retry --baseline /kaggle/working/hw4/submission_baseli
 `baseline` генерує MamayLM із покроковим промптом. `retry` повторно генерує рядки, у яких CSV із попереднього прогону має 0. Число 0 може бути коректним, тому такий прийом слід оцінювати на validation. Результати на публічному Kaggle, повідомлені в чаті, становили 0.81 і 0.86 відповідно, без незалежного доступу до історії подань.
 
 Файли `results/prompt_validation.csv`, `results/ensemble_validation.csv` і `results/consensus_validation.csv` походять з виконаних користувачем запусків. У `prompt_validation.csv` оригінальна колонка `prediction` для reasoning порожня через помилку парсингу слова `число`; сирий текст відповіді збережений у колонці `output`. Два наступні файли стосуються інших validation-вибірок, тому їхні показники не слід напряму порівнювати між собою.
+
+Парний bootstrap для двох збережених validation-вибірок виконується командою `python code/bootstrap.py`. Він використовує pandas і NumPy та перезаписує `results/bootstrap_summary.csv`. Це оцінка за наявними передбаченнями, без нової генерації моделі.
