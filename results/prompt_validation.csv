@@ -1,0 +1,564 @@
+model,strategy,id,skill,expected,prediction,correct,output
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,64e572,U-LEN,7318,7318,True,Відповідь: 7318
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,db5d9e,U-MASS,1851,23.5,False,Відповідь: 23.5
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,2650b3,N-POWER,11,11,True,Відповідь: 11
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,73e72e,G-VOL,1331,1331,True,Відповідь: 1331
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,2d9330,WORD-2,39,225,False,Відповідь: 225
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,37a413,N-DIVTEST,1,8,False,Відповідь: 8
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,730b89,D-ADD,17.1,17.1,True,Відповідь: 17.1
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,d3d450,F-MIXED,2,2,True,Відповідь: 2
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,997c34,AVG,9,9.5,False,Відповідь: 9.5
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,b6fd8e,D-SUB,11.89,11.89,True,Відповідь: 11.89
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,61d188,WORD-1,410,410,True,Відповідь: 410
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,ce2eda,P-PCT,304,304,True,Відповідь: 304
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,dcb30d,N-MUL-MULTI,3111,3071,False,Відповідь: 3071
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,529a3e,D-MUL10,1.624,1.624,True,Відповідь: 1.624
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,7e7bd5,F-REDUCE,6,7,False,Відповідь: 7
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,2bc19b,MOTION,61,61,True,Відповідь: 61
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,ac92ec,N-DIV-MULTI,102,102,True,Відповідь: 102
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,65b00a,N-ADD-MULTI,1006,1006,True,Відповідь: 1006
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,9d94db,EQ-ADD-SUB,40,40,True,Відповідь: 40
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,c302e4,N-DIVTEST,5,6,False,Відповідь: 6
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,8f68dc,N-ROUND,500,500,True,Відповідь: 500
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,858508,WORD-1,416,416,True,Відповідь: 416
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,17a88d,N-DIVREM,23,23,True,Відповідь: 23
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,bd0b9c,N-GCD,12,12,True,Відповідь: 12
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,1790c5,D-MUL10,3.216,3.216,True,Відповідь: 3.216
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,9df867,F-REDUCE,2,2,True,Відповідь: 2
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,94996a,N-DIVTEST,2,4,False,Відповідь: 4
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,c9a831,MOTION,12,12,True,Відповідь: 12
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,1e29d1,WORD-2,22,6.5,False,Відповідь: 6.5
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,efa4f9,N-SUB-MULTI,245,245,True,Відповідь: 245
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,b66b0b,N-DIVTEST,4,8,False,Відповідь: 8
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,5007b4,N-ROUND,5000,5000,True,Відповідь: 5000
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,9b7839,N-DIVREM,6,2,False,Відповідь: 2
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,4d52f4,MOTION,256,130,False,Відповідь: 130
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,e498ba,AVG,43,43,True,Відповідь: 43
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,114a6d,WORD-1,4,4,True,Відповідь: 4
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,8a020c,D-SUB,4.82,4.82,True,Відповідь: 4.82
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,685be8,N-GCD,18,18,True,Відповідь: 18
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,10481d,N-DIV-MULTI,8509,8509,True,Відповідь: 8509
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,cc1ebe,WORD-1,14,14,True,Відповідь: 14
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,dfe190,G-VOL,5,5,True,Відповідь: 5
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,efc37d,F-REDUCE,14,3,False,Відповідь: 3
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,afcc4d,N-DIVREM,18,18,True,Відповідь: 18
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,c14182,N-ROUND,634800,634800,True,Відповідь: 634800
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,914122,WORD-2,165,125,False,Відповідь: 125
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,fcc1a2,WORD-2,294,284,False,Відповідь: 284
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,0b8366,D-MUL10,0.001012,0.001012,True,Відповідь: 0.001012
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,2f7c9c,N-SUB-MULTI,206,206,True,Відповідь: 206
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,b826d6,U-MASS,5100,510,False,Відповідь: 510
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,6933df,G-AREA,3,3,True,Відповідь: 3
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,ff2f7a,WORD-1,177,177,True,Відповідь: 177
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,632d57,N-DIVTEST,1,4,False,Відповідь: 4
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,e6c62f,G-AREA,16,16,True,Відповідь: 16
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,d39318,D-MUL10,0.04876,0.04876,True,Відповідь: 0.04876
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,51b493,N-GCD,18,18,True,Відповідь: 18
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,b1c562,EQ-MUL,51,51,True,Відповідь: 51
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,c550a6,P-PCT,95,95,True,Відповідь: 95
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,2775b0,P-PCT,178,178,True,Відповідь: 178
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,53c0d8,P-PCT,324,324,True,Відповідь: 324
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,direct,389644,U-MASS,901,9.1,False,Відповідь: 9.1
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,64e572,U-LEN,7318,,False,"7 км = 7000 м
+7000 м + 318 м = 7318 м
+
+Відповідь: число 7318"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,db5d9e,U-MASS,1851,,False,"18 ц 51 кг = 1800 кг + 51 кг = 1851 кг.
+
+Відповідь: число 1851"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,2650b3,N-POWER,11,,False,"2³ + 3 = 8 + 3 = 11.
+
+Відповідь: число 11"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,73e72e,G-VOL,1331,,False,"Об'єм куба обчислюється за формулою: V = a^3, де a - довжина ребра куба.
+
+У цьому випадку, a = 11 м.
+
+Отже, V = 11^3 = 1331 м^3.
+
+Відповідь: число 1331"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,2d9330,WORD-2,39,,False,"Спочатку обчислюємо загальну кількість велосипедів, які прибули: 117.
+Потім обчислюємо загальну кількість велосипедів, які поїхали: 497.
+Далі обчислюємо кількість велосипедів, що залишилися на стоянці: 419 + 117 - 497 = 136.
+
+Відповідь: число 136"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,37a413,N-DIVTEST,1,,False,"Щоб визначити, скільки чисел ділиться на 10, нам потрібно перевірити, чи закінчується число на 0.
+
+Перевіримо кожне число:
+- 730 закінчується на 0
+- 545 закінчується на 5
+- 175 закінчується на 5
+- 724 закінчується на 4
+- 233 закінчується на 3
+- 342 закінчується на 2
+- 929 закінчується на 9
+- 612 закінчується на 2
+
+З чисел, що ми перевірили, тільки 730 закінчується на 0.
+
+Отже, 1 число ділиться на 10.
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,730b89,D-ADD,17.1,,False,"8,7 + 8,4 = 17,1
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,d3d450,F-MIXED,2,,False,"Щоб знайти цілу частину неправильного дробу 9/4, потрібно поділити чисельник на знаменник.
+
+9 ÷ 4 = 2.25
+
+Ціла частина числа 2.25 дорівнює 2.
+
+Відповідь: число 2"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,997c34,AVG,9,,False,"Спочатку потрібно знайти загальну кількість літрів води.
+
+Загальна кількість літрів = 7 + 3 + 4 + 14 + 17 = 45 літрів
+
+Далі, потрібно поділити загальну кількість літрів на кількість відер, щоб знайти середню кількість літрів у кожному відрі.
+
+Середня кількість літрів = 45 / 5 = 9 літрів
+
+Відповідь: число 9"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,b6fd8e,D-SUB,11.89,,False,"23,79 - 11,9 = 11,89
+
+Відповідь: число 11,89"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,61d188,WORD-1,410,,False,"692 - 282 = 410
+
+Відповідь: число 410"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,ce2eda,P-PCT,304,,False,"Обчислення:
+Знижка = 40% від 760 грн
+Знижка = 0.40 * 760 грн
+Знижка = 304 грн
+
+Відповідь: число 304"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,dcb30d,N-MUL-MULTI,3111,,False,"183 × 17 = 3111
+
+Відповідь: число 3111"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,529a3e,D-MUL10,1.624,,False,"162,4 : 100 = 1,624
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,7e7bd5,F-REDUCE,6,,False,"Щоб знайти найбільше число, на яке можна скоротити дріб 42/60, потрібно знайти найбільший спільний дільник (НСД) чисел 42 і 60.
+
+1.  Розкладемо числа на прості множники:
+    - 42 = 2 * 3 * 7
+    - 60 = 2^2 * 3 * 5
+
+2.  Визначимо спільні прості множники:
+    - Спільні множники: 2 і 3
+
+3.  Знайдемо найвищий степінь кожного спільного множника:
+    - 2^1
+    - 3^1
+
+4.  Обчислимо НСД:
+    - НСД(42, 60) = 2^"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,2bc19b,MOTION,61,,False,"Швидкість обчислюється шляхом ділення відстані на час.
+
+Швидкість = Відстань / Час
+Швидкість = 122 км / 2 год
+Швидкість = 61 км/год
+
+Відповідь: число 61"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,ac92ec,N-DIV-MULTI,102,,False,"612 : 6 = 102
+
+Відповідь: число 102"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,65b00a,N-ADD-MULTI,1006,,False,"289 + 717 = 1006
+
+Відповідь: число 1006"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,9d94db,EQ-ADD-SUB,40,,False,"Розв'язуємо рівняння:
+
+433 - x = 393
+
+Віднімемо 393 від обох частин рівняння:
+
+433 - 393 - x = 393 - 393
+
+40 - x = 0
+
+Додамо x до обох частин рівняння:
+
+40 = x
+
+Відповідь: число 40"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,c302e4,N-DIVTEST,5,,False,"Щоб визначити, скільки чисел ділиться на 3, нам потрібно перевірити, чи сума їх цифр ділиться на 3.
+
+Перевіримо кожне число:
+- 801: 8 + 0 + 1 = 9, що ділиться на 3.
+- 927: 9 + 2 + 7 = 18, що ділиться на 3.
+- 693: 6 + 9 + 3 = 18, що ділиться на 3.
+- 748: 7 + 4 + 8 = 19, що не ділиться на 3.
+- 453: 4 + 5 + 3 = 12, що ділиться на 3.
+- 547: 5 + 4 + "
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,8f68dc,N-ROUND,500,,False,"494 округлюється до 500.
+
+Відповідь: число 500"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,858508,WORD-1,416,,False,"Обчислення:
+8 зошитів * 52 грн/зошит = 416 грн
+
+Відповідь: число 416"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,17a88d,N-DIVREM,23,,False,"Щоб знайти неповну частку від ділення 286 на 12, потрібно поділити 286 на 12 і записати цілу частину результату.
+
+286 ÷ 12 = 23 з остачею 10.
+
+Отже, неповна частка дорівнює 23.
+
+Відповідь: число 23"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,bd0b9c,N-GCD,12,,False,"Щоб знайти найбільший спільний дільник (НСД) чисел 60 і 72, ми можемо використати алгоритм Евкліда.
+
+1.  Поділимо 72 на 60:
+    72 ÷ 60 = 1 (остача 12)
+
+2.  Поділимо 60 на 12:
+    60 ÷ 12 = 5 (остача 0)
+
+Оскільки остача дорівнює 0, найбільший спільний дільник чисел 60 і 72 дорівнює 12.
+
+Відповідь: число 12"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,1790c5,D-MUL10,3.216,,False,"32,16 : 10 = 3,216
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,9df867,F-REDUCE,2,,False,"Щоб скоротити дріб 28/42, потрібно знайти найбільший спільний дільник (НСД) чисельника (28) і знаменника (42).
+
+Факторизація 28: 2 * 2 * 7
+Факторизація 42: 2 * 3 * 7
+
+НСД (28, 42) = 2 * 7 = 14
+
+Тепер поділимо чисельник і знаменник на НСД:
+28 / 14 = 2
+42 / 14 = 3
+
+Скорочений дріб: 2/3
+
+Відповідь: число 2"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,94996a,N-DIVTEST,2,,False,"Щоб визначити, скільки чисел ділиться на 3, нам потрібно перевірити кожне число на ділимість на 3. Число ділиться на 3, якщо сума його цифр ділиться на 3.
+
+Перевіримо кожне число:
+- 250: 2 + 5 + 0 = 7, не ділиться на 3.
+- 453: 4 + 5 + 3 = 12, ділиться на 3.
+- 603: 6 + 0 + 3 = 9, ділиться на 3.
+- 449: 4 + 4 + 9 = 17, не ділиться на 3.
+- 517: 5 + 1 + 7 = 13, не ділиться на "
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,c9a831,MOTION,12,,False,"Розв'язуємо задачу:
+
+1.  **Обчислюємо час руху:**
+    *   Швидкість: 33 м/хв
+    *   Відстань: 396 м
+    *   Час = Відстань / Швидкість
+    *   Час = 396 м / 33 м/хв = 12 хв
+
+Відповідь: число 12"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,1e29d1,WORD-2,22,,False,"Спочатку знайдемо загальний об'єм соку:
+47 л + 19 л = 66 л
+
+Потім поділимо загальний об'єм на кількість бідонів:
+66 л / 3 бідони = 22 л
+
+Відповідь: число 22"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,efa4f9,N-SUB-MULTI,245,,False,"740 - 495 = 245
+
+Відповідь: число 245"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,b66b0b,N-DIVTEST,4,,False,"Щоб визначити, скільки чисел ділиться на 9, нам потрібно перевірити кожне число на ділимість на 9. Число ділиться на 9, якщо сума його цифр ділиться на 9.
+
+Перевіримо кожне число:
+- 792: 7 + 9 + 2 = 18, що ділиться на 9.
+- 226: 2 + 2 + 6 = 10, що не ділиться на 9.
+- 387: 3 + 8 + 7 = 18, що ділиться на 9.
+- 148: 1 + 4 + 8 = 13, що не ділиться на 9.
+- 759: 7 + 5 + 9 = 21"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,5007b4,N-ROUND,5000,,False,"5006 округлюється до найближчої тисячі, оскільки 5000 знаходиться в межах 5000-9999.
+
+Обчислення:
+5006 / 1000 = 5.006
+Оскільки десяткова частина 0.006 менша за 0.5, ми округлюємо до 5.
+
+Відповідь: число 5"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,9b7839,N-DIVREM,6,,False,"222 поділити на 8.
+
+222 ÷ 8 = 27 з остачею 6.
+
+Відповідь: число 6"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,4d52f4,MOTION,256,,False,"Розв'язуємо задачу:
+
+Нехай відстань між велосипедистами на початку була \( x \) км.
+
+За час \( t = 8 \) год перший велосипедист проїде \( 13 \times 8 = 104 \) км, а другий велосипедист проїде \( 19 \times 8 = 152 \) км.
+
+Оскільки вони зустрілися, сумарна відстань, яку вони проїхали, дорівнює початковій відстані між ними:
+
+\( 104 + 152 = x \)
+
+Отже, \( x = 256 \) км.
+
+Відповідь: число 256"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,e498ba,AVG,43,,False,"Спочатку потрібно знайти середнє арифметичне довжин тіней.
+
+1.  Додаємо довжини тіней: 40 + 42 + 38 + 52 = 172 см
+2.  Ділимо суму на кількість вимірювань: 172 / 4 = 43 см
+
+Відповідь: число 43"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,114a6d,WORD-1,4,,False,"Кожен ряд містить 4 стільці.
+
+Обчислення:
+Загальна кількість стільців: 40
+Кількість рядів: 10
+Кількість стільців у кожному ряду: 40 / 10 = 4
+
+Відповідь: число 4"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,8a020c,D-SUB,4.82,,False,"15,62 - 10,8 = 4,82
+
+Відповідь: число 4,82"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,685be8,N-GCD,18,,False,"Щоб знайти найбільший спільний дільник (НСД) чисел 36 і 162, ми можемо використати алгоритм Евкліда.
+
+1.  Поділимо 162 на 36:
+    162 ÷ 36 = 4 з остачею 18.
+
+2.  Тепер поділимо 36 на 18:
+    36 ÷ 18 = 2 з остачею 0.
+
+Оскільки остача дорівнює 0, найбільший спільний дільник чисел 36 і 162 дорівнює 18.
+
+Відповідь: число 18"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,10481d,N-DIV-MULTI,8509,,False,"25527 : 3 = 8509.166666666666
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,cc1ebe,WORD-1,14,,False,"Спочатку знайдемо вартість одного зошита, поділивши загальну суму на кількість зошитів:
+
+98 грн / 7 зошитів = 14 грн/зошит
+
+Відповідь: число 14"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,dfe190,G-VOL,5,,False,"Площа основи прямокутного паралелепіпеда дорівнює 28 см².
+Об'єм прямокутного паралелепіпеда дорівнює 140 см³.
+Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де V - об'єм, S - площа основи, h - висота.
+Підставляємо відомі значення: 140 = 28 * h.
+Розв'язуємо рівняння відносно h: h = 140 / 28 = 5.
+Відповідь: число 5."
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,efc37d,F-REDUCE,14,,False,"Щоб знайти найбільше число, на яке можна скоротити дріб 42/56, потрібно знайти найбільший спільний дільник (НСД) чисел 42 і 56.
+
+Розкладемо числа на прості множники:
+42 = 2 * 3 * 7
+56 = 2 * 2 * 2 * 7
+
+НСД(42, 56) = 2 * 7 = 14
+
+Отже, дріб 42/56 можна скоротити на 14.
+
+Відповідь: число 14"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,afcc4d,N-DIVREM,18,,False,"Щоб знайти неповну частку від ділення 164 на 9, потрібно поділити 164 на 9 і записати цілу частину результату.
+
+164 ÷ 9 = 18 з остачею 2.
+
+Отже, неповна частка дорівнює 18.
+
+Відповідь: число 18"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,c14182,N-ROUND,634800,,False,"Щоб округлити число 634756 до сотень, потрібно подивитися на розряд десятків. У числі 634756 розряд десятків дорівнює 5. Оскільки 5 менше 5, ми округлюємо вниз. Отже, 634756 округлюється до 634000.
+
+Відповідь: число 634000"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,914122,WORD-2,165,,False,"Спочатку обчислюємо загальну кількість зошитів після прибуття:
+271 (початкова кількість) + 23 (привезено) = 294 зошити
+
+Потім обчислюємо кількість зошитів після продажу:
+294 (після прибуття) - 129 (продано) = 165 зошитів
+
+Відповідь: число 165"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,fcc1a2,WORD-2,294,,False,"Спочатку обчислюємо загальну кількість борошна після додавання:
+241 кг + 247 кг = 488 кг
+
+Потім віднімаємо використане борошно:
+488 кг - 194 кг = 294 кг
+
+Відповідь: число 294"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,0b8366,D-MUL10,0.001012,,False,"1,012 : 1000 = 0,001012
+
+Обчислення:
+1,012 поділити на 1000.
+1,012 / 1000 = 0,001012
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,2f7c9c,N-SUB-MULTI,206,,False,"925 - 719 = 206
+
+Відповідь: число 206"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,b826d6,U-MASS,5100,,False,"51 центнер = 51 * 100 кг = 5100 кг.
+
+Відповідь: число 5100"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,6933df,G-AREA,3,,False,"Площа квадрата обчислюється за формулою: S = a², де S – площа, а a – довжина сторони.
+
+У даному випадку, S = 9 м².
+
+Щоб знайти довжину сторони, потрібно знайти квадратний корінь з площі:
+
+a = √S = √(9 м²) = 3 м.
+
+Відповідь: число 3"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,ff2f7a,WORD-1,177,,False,"Обчислення:
+Різниця в довжинах = Довжина першої стежки - Довжина другої стежки
+Різниця в довжинах = 308 м - 131 м
+Різниця в довжинах = 177 м
+
+Відповідь: число 177"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,632d57,N-DIVTEST,1,,False,"Щоб визначити, скільки чисел ділиться на 9, нам потрібно перевірити, чи сума їх цифр ділиться на 9.
+
+636: 6 + 3 + 6 = 15, не ділиться на 9.
+529: 5 + 2 + 9 = 16, не ділиться на 9.
+815: 8 + 1 + 5 = 14, не ділиться на 9.
+175: 1 + 7 + 5 = 13, не ділиться на 9.
+245: 2 + 4 + 5 = 11, не ділиться на 9.
+853: 8 + 5 + 3 = 16, не ділиться на 9.
+270: 2 + "
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,e6c62f,G-AREA,16,,False,"Площа квадрата обчислюється за формулою: площа = сторона * сторона, або площа = сторона².
+
+У задачі площа дорівнює 256 см², тому:
+
+256 = сторона²
+
+Щоб знайти сторону, потрібно знайти квадратний корінь з 256:
+
+√256 = 16
+
+Отже, довжина сторони квадрата дорівнює 16 см.
+
+Відповідь: число 16"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,d39318,D-MUL10,0.04876,,False,"48,76 : 1000 = 0,04876
+
+Відповідь: число"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,51b493,N-GCD,18,,False,"Щоб знайти найбільший спільний дільник (НСД) чисел 108 і 90, ми можемо використати алгоритм Евкліда.
+
+1.  Поділимо 108 на 90:
+    108 ÷ 90 = 1 (остача 18)
+
+2.  Поділимо 90 на 18:
+    90 ÷ 18 = 5 (остача 0)
+
+Оскільки остача дорівнює 0, найбільший спільний дільник чисел 108 і 90 дорівнює 18.
+
+Відповідь: число 18"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,b1c562,EQ-MUL,51,,False,"x : 3 = 17
+
+Щоб розв'язати це рівняння, помножимо обидві частини на 3:
+
+3 * (x : 3) = 17 * 3
+
+x = 51
+
+Відповідь: число 51"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,c550a6,P-PCT,95,,False,"Розв'яжемо задачу.
+
+Нехай число, яке ми шукаємо, буде x.
+
+Згідно з умовою задачі, 20% від x дорівнюють 19.
+
+Можемо записати це як рівняння:
+
+0.20 * x = 19
+
+Щоб знайти x, поділимо обидві частини рівняння на 0.20:
+
+x = 19 / 0.20
+
+x = 95
+
+Відповідь: число 95."
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,2775b0,P-PCT,178,,False,"Туристи пройшли 50% від 356 км.
+50% від 356 км = 0.5 * 356 км = 178 км.
+
+Відповідь: число 178"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,53c0d8,P-PCT,324,,False,"Туристи пройшли 50% від загальної довжини маршруту, що становить 162 км.
+Щоб знайти загальну довжину маршруту, потрібно помножити 162 км на 2, оскільки 50% = 1/2.
+Отже, загальна довжина маршруту становить 162 км * 2 = 324 км.
+
+Відповідь: число 324"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,reasoning,389644,U-MASS,901,,False,"9 центнерів 1 кілограм дорівнюють 900 кілограмів + 1 кілограм = 901 кілограм.
+
+Відповідь: число 901"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,64e572,U-LEN,7318,7.318,False,Відповідь: 7.318
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,db5d9e,U-MASS,1851,23.5,False,"Відповідь: 23,5"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,2650b3,N-POWER,11,11,True,Відповідь: 11
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,73e72e,G-VOL,1331,1331,True,Відповідь: 1331
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,2d9330,WORD-2,39,39,True,"Задача: На стоянці було 419 велосипедів. Приїхало ще 117 велосипедів, а 497 велосипедів поїхало. Скільки велосипедів на стоянці тепер?
+
+Спочатку обчислюємо загальну кількість велосипедів, що прибули: 419 + 117 = 536
+
+Потім обчислюємо загальну кількість велосипедів, що поїхали: 497
+
+Тепер обчислюємо кількість велосипедів на стоянці після від'ємного впливу: 536 - 497 = 39
+
+Відповідь: 39"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,37a413,N-DIVTEST,1,8,False,Відповідь: 8
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,730b89,D-ADD,17.1,17.1,True,Відповідь: 17.1
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,d3d450,F-MIXED,2,2,True,Відповідь: 2
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,997c34,AVG,9,9,True,"Задача:
+У кількох відрах було води: 7 л, 3 л, 4 л, 14 л, 17 л. Скільки літрів води в середньому було в одному відрі?
+
+Спочатку знайдемо загальну кількість води: 7 + 3 + 4 + 14 + 17 = 45 л
+
+Далі, поділимо загальну кількість води на кількість відер: 45 / 5 = 9 л
+
+Відповідь: 9"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,b6fd8e,D-SUB,11.89,11.89,True,Відповідь: 11.89
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,61d188,WORD-1,410,410,True,Відповідь: 410
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,ce2eda,P-PCT,304,304,True,Відповідь: 304
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,dcb30d,N-MUL-MULTI,3111,3111,True,Відповідь: 3111
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,529a3e,D-MUL10,1.624,1.624,True,Відповідь: 1.624
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,7e7bd5,F-REDUCE,6,7,False,Відповідь: 7
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,2bc19b,MOTION,61,61,True,Відповідь: 61
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,ac92ec,N-DIV-MULTI,102,102,True,Відповідь: 102
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,65b00a,N-ADD-MULTI,1006,1006,True,Відповідь: 1006
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,9d94db,EQ-ADD-SUB,40,40,True,Відповідь: 40
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,c302e4,N-DIVTEST,5,8,False,Відповідь: 8
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,8f68dc,N-ROUND,500,500,True,Відповідь: 500
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,858508,WORD-1,416,416,True,Відповідь: 416
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,17a88d,N-DIVREM,23,23,True,Відповідь: 23
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,bd0b9c,N-GCD,12,12,True,Відповідь: 12
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,1790c5,D-MUL10,3.216,3.216,True,"Відповідь: 3,216"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,9df867,F-REDUCE,2,2,True,Відповідь: 2
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,94996a,N-DIVTEST,2,4,False,Відповідь: 4
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,c9a831,MOTION,12,12,True,Відповідь: 12
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,1e29d1,WORD-2,22,22,True,"Задача: У двох бочках було 47 л і 19 л соку. Увесь сік порівну розлили у 3 бідони. Скільки літрів соку у кожному бідоні?
+Розв'язання:
+Спочатку обчислюємо загальну кількість соку: 47 л + 19 л = 66 л
+Потім ділимо загальну кількість соку на кількість бідонів: 66 л / 3 бідони = 22 л
+Відповідь: 22"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,efa4f9,N-SUB-MULTI,245,245,True,Відповідь: 245
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,b66b0b,N-DIVTEST,4,8,False,Відповідь: 8
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,5007b4,N-ROUND,5000,5000,True,Відповідь: 5000
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,9b7839,N-DIVREM,6,6,True,Відповідь: 6
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,4d52f4,MOTION,256,,False,"Задача: Назустріч одне одному одночасно виїхали два велосипедисти. Швидкість першого 13 км/год, швидкість другого 19 км/год. Вони зустрілися через 8 год. Яка була початкова відстань між ними, у км?
+
+Розв'язання:
+Нехай початкова відстань між велосипедистами буде S км.
+За час t = 8 год перший велосипедист проїде відстань S1 = 13 * 8 = 104 км.
+За час t = 8 год другий велосипедист проїде відстань S2 = 19 * 8 = 152 км.
+Оскільки велосипедисти зустрілися, сумарна відстань, яку вони проїхали, дорівнює початковій відстані між ними: S"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,e498ba,AVG,43,42,False,"Задача: Протягом кількох днів вимірювали довжину тіні дерева: 40 см, 42 см, 38 см, 52 см. Знайди середню довжину тіні в сантиметрах.
+Відповідь: 42"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,114a6d,WORD-1,4,4,True,Відповідь: 4
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,8a020c,D-SUB,4.82,4.82,True,"Відповідь: 4,82"
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,685be8,N-GCD,18,18,True,Відповідь: 18
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,10481d,N-DIV-MULTI,8509,8509,True,Відповідь: 8509
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,cc1ebe,WORD-1,14,14,True,Відповідь: 14
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,dfe190,G-VOL,5,5,True,Відповідь: 5
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,efc37d,F-REDUCE,14,3,False,Відповідь: 3
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,afcc4d,N-DIVREM,18,18,True,Відповідь: 18
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,c14182,N-ROUND,634800,634800,True,Відповідь: 634800
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,914122,WORD-2,165,105,False,Відповідь: 105
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,fcc1a2,WORD-2,294,254,False,Відповідь: 254
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,0b8366,D-MUL10,0.001012,0.001012,True,Відповідь: 0.001012
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,2f7c9c,N-SUB-MULTI,206,206,True,Відповідь: 206
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,b826d6,U-MASS,5100,510,False,Відповідь: 510
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,6933df,G-AREA,3,3,True,Відповідь: 3
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,ff2f7a,WORD-1,177,177,True,Відповідь: 177
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,632d57,N-DIVTEST,1,,False,"Задача: Скільки з чисел 636, 529, 815, 175, 245, 853, 270, 174 діляться на 9?
+
+Щоб визначити, скільки чисел діляться на 9, нам потрібно перевірити, чи сума їх цифр ділиться на 9.
+
+636: 6 + 3 + 6 = 15 (не ділиться на 9)
+529: 5 + 2 + 9 = 16 (не ділиться на 9)
+815: 8 + 1 + 5 = 14 (не ділиться на 9)
+175: 1 + 7 + 5 = 13 (не ділиться на 9)
+245: "
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,e6c62f,G-AREA,16,16,True,Відповідь: 16
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,d39318,D-MUL10,0.04876,0.04876,True,Відповідь: 0.04876
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,51b493,N-GCD,18,18,True,Відповідь: 18
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,b1c562,EQ-MUL,51,51,True,Відповідь: 51
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,c550a6,P-PCT,95,95,True,Відповідь: 95
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,2775b0,P-PCT,178,178,True,Відповідь: 178
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,53c0d8,P-PCT,324,324,True,Відповідь: 324
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,389644,U-MASS,901,9.01,False,Відповідь: 9.01

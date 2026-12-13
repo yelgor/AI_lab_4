@@ -1,0 +1,11 @@
+source,strategy,n,correct,unparsed,note
+prompt_validation.csv,direct,60,42,0,
+prompt_validation.csv,reasoning,60,0,60,original parser; reasoning emitted число prefix
+prompt_validation.csv,few_shot,60,45,2,
+ensemble_validation.csv,baseline,100,86,5,separate 100-example split
+ensemble_validation.csv,direct,100,75,0,separate 100-example split
+ensemble_validation.csv,few_shot,100,74,4,separate 100-example split
+ensemble_validation.csv,ensemble,100,82,1,separate 100-example split
+consensus_validation.csv,baseline,100,85,0,another 100-example split
+consensus_validation.csv,consensus,100,90,0,another 100-example split
+prompt_validation.csv,reasoning_reparsed,60,45,12,"same model outputs, parsed again after fixing literal число prefix"
